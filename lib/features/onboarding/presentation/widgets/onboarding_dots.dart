@@ -1,23 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
-class OnboardingDots extends StatefulWidget {
- OnboardingDots({super.key,required this.currentIndex});
+class OnboardingDots extends StatelessWidget {
+ const OnboardingDots({super.key,required this.currentIndex});
 
- int currentIndex;
+ final int currentIndex;
 
-  @override
-  State<OnboardingDots> createState() => _OnboardingDotsState();
-}
-
-class _OnboardingDotsState extends State<OnboardingDots> {
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: List.generate(3, (index){
-        print("currentIndex: ${widget.currentIndex}");
-        return _buildDot(context, isActive: index == widget.currentIndex);
+        print("currentIndex: $currentIndex");
+        return _buildDot(context, isActive: index == currentIndex);
       }),
     );
   }
