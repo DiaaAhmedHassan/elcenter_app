@@ -1,0 +1,17 @@
+{
+    "appName": "Elcenter",
+    
+    "onboarding1Title": "Discover the best teachers in your area",
+    "onboarding1subtitle": "Search for the best subject teachers, compare ratings and prices, then choose the right one for you",
+
+
+    "onboarding2Title": "Book appropriate appointments and avoid conflicts between appointments",
+    "onboarding2subtitle": "The system automatically reviews your weekly schedule and alerts you immediately if appointments conflict",
+
+    "onboarding3Title": "Organize your groups and students easily",
+    "onboarding3subtitle": "Create multiple groups for each class, set capacity and timings, and track attendance from one place", 
+
+    "next": "Next",
+    "startNow": "Start Now"
+
+}
