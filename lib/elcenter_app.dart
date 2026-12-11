@@ -18,12 +18,14 @@ class ElcenterApp extends StatelessWidget {
       splitScreenMode: true,
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        initialRoute: RouteNames.onboarding,
+        initialRoute: RouteNames.roleSelectionScreen,
         onGenerateRoute: AppRouter.ongenerateRoute,
+
+
         theme: AppTheme.light,
         darkTheme: AppTheme.dark,
-        themeMode: ThemeMode.system,
-        locale: Locale("ar"),
+        themeMode: ThemeMode.dark,
+        locale: Locale("en"),
         supportedLocales: [Locale("en"), Locale("ar")],
         localizationsDelegates: [
           AppLocalizations.delegate,

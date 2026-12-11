@@ -148,6 +148,222 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Start Now'**
   String get startNow;
+
+  /// No description provided for @welcomToElcenter.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcom to Elcenter'**
+  String get welcomToElcenter;
+
+  /// No description provided for @subWelcom.
+  ///
+  /// In en, this message translates to:
+  /// **'Select your account type to start organizing your study groups or to book the group nearest to you, ensuring there are no scheduling conflicts.'**
+  String get subWelcom;
+
+  /// No description provided for @student.
+  ///
+  /// In en, this message translates to:
+  /// **'Student'**
+  String get student;
+
+  /// No description provided for @studentSelectionSubTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Find teachers, compare ratings and prices, and book your sessions.'**
+  String get studentSelectionSubTitle;
+
+  /// No description provided for @teacher.
+  ///
+  /// In en, this message translates to:
+  /// **'Teacher'**
+  String get teacher;
+
+  /// No description provided for @teacherSelectionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your groups, organize your schedule, and track your students'**
+  String get teacherSelectionSubtitle;
+
+  /// No description provided for @contenueAs.
+  ///
+  /// In en, this message translates to:
+  /// **'Contenue as '**
+  String get contenueAs;
+
+  /// No description provided for @allLevels.
+  ///
+  /// In en, this message translates to:
+  /// **'All educational levels: primary ● middle ● secondary'**
+  String get allLevels;
+
+  /// No description provided for @groupsPlatform.
+  ///
+  /// In en, this message translates to:
+  /// **'Studing groups platform'**
+  String get groupsPlatform;
+
+  /// No description provided for @login.
+  ///
+  /// In en, this message translates to:
+  /// **'Login'**
+  String get login;
+
+  /// No description provided for @signup.
+  ///
+  /// In en, this message translates to:
+  /// **'Signup'**
+  String get signup;
+
+  /// No description provided for @createNewAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create new {accountType} account'**
+  String createNewAccount(String accountType);
+
+  /// No description provided for @joinElcenter.
+  ///
+  /// In en, this message translates to:
+  /// **'Join Elcenter platform in few steps'**
+  String get joinElcenter;
+
+  /// No description provided for @fullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Full name'**
+  String get fullName;
+
+  /// No description provided for @fullNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Youssef Ahmed Ali'**
+  String get fullNameHint;
+
+  /// No description provided for @email.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get email;
+
+  /// No description provided for @emailHint.
+  ///
+  /// In en, this message translates to:
+  /// **'example@gmail.com'**
+  String get emailHint;
+
+  /// No description provided for @phoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number'**
+  String get phoneNumber;
+
+  /// No description provided for @phoneNumberHint.
+  ///
+  /// In en, this message translates to:
+  /// **'01XXXXXXXX'**
+  String get phoneNumberHint;
+
+  /// No description provided for @city.
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get city;
+
+  /// No description provided for @cityHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Alexandria'**
+  String get cityHint;
+
+  /// No description provided for @state.
+  ///
+  /// In en, this message translates to:
+  /// **'State'**
+  String get state;
+
+  /// No description provided for @stateHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Smoha'**
+  String get stateHint;
+
+  /// No description provided for @password.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get password;
+
+  /// No description provided for @passwordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'write a pssword that contains 8 characters at least'**
+  String get passwordHint;
+
+  /// No description provided for @confirmPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm password'**
+  String get confirmPassword;
+
+  /// No description provided for @confirmPasswordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Retype password'**
+  String get confirmPasswordHint;
+
+  /// No description provided for @subject.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject'**
+  String get subject;
+
+  /// No description provided for @subjectHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Physics'**
+  String get subjectHint;
+
+  /// No description provided for @educationalLevels.
+  ///
+  /// In en, this message translates to:
+  /// **'Educational levels'**
+  String get educationalLevels;
+
+  /// No description provided for @primary.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary'**
+  String get primary;
+
+  /// No description provided for @middle.
+  ///
+  /// In en, this message translates to:
+  /// **'Middle'**
+  String get middle;
+
+  /// No description provided for @secondary.
+  ///
+  /// In en, this message translates to:
+  /// **'secondary'**
+  String get secondary;
+
+  /// No description provided for @expYears.
+  ///
+  /// In en, this message translates to:
+  /// **'Experaince years'**
+  String get expYears;
+
+  /// No description provided for @expYearsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'10'**
+  String get expYearsHint;
+
+  /// No description provided for @alreadyHaveAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Already have an account'**
+  String get alreadyHaveAccount;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

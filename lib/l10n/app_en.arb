@@ -12,6 +12,55 @@
     "onboarding3subtitle": "Create multiple groups for each class, set capacity and timings, and track attendance from one place", 
 
     "next": "Next",
-    "startNow": "Start Now"
+    "startNow": "Start Now", 
+
+    "welcomToElcenter": "Welcom to Elcenter",
+    "subWelcom": "Select your account type to start organizing your study groups or to book the group nearest to you, ensuring there are no scheduling conflicts.", 
+
+    "student": "Student",
+    "studentSelectionSubTitle": "Find teachers, compare ratings and prices, and book your sessions.",
+
+    "teacher": "Teacher", 
+    "teacherSelectionSubtitle": "Create your groups, organize your schedule, and track your students", 
+
+    "contenueAs": "Contenue as ",
+    "allLevels": "All educational levels: primary ● middle ● secondary", 
+
+    "groupsPlatform": "Studing groups platform",
+    "login": "Login",
+    "signup": "Signup",
+
+    "createNewAccount": "Create new {accountType} account",
+    "@createNewAccount": {"placeholders": {
+        "accountType": {"type": "String", "example": "John"}
+    }},
+
+    "joinElcenter": "Join Elcenter platform in few steps",
+    "fullName": "Full name",
+    "fullNameHint": "Youssef Ahmed Ali", 
+    "email": "Email",
+    "emailHint": "example@gmail.com",
+    "phoneNumber": "Phone number",
+    "phoneNumberHint": "01XXXXXXXX",
+    "city": "City",
+    "cityHint": "Alexandria",
+    "state": "State", 
+    "stateHint": "Smoha",
+    "password": "Password",
+    "passwordHint": "write a pssword that contains 8 characters at least",
+    "confirmPassword": "Confirm password",
+    "confirmPasswordHint": "Retype password",
+
+    "subject": "Subject",
+    "subjectHint": "Physics",
+    "educationalLevels": "Educational levels",
+    "primary": "Primary",
+    "middle": "Middle",
+    "secondary": "secondary",
+    "expYears": "Experaince years",
+    "expYearsHint": "10",
+
+    "alreadyHaveAccount": "Already have an account"
+    
 
 }

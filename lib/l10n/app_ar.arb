@@ -12,5 +12,54 @@
     "onboarding3subtitle": "أنشئ مجموعات متعددةلكل صف دراسي, حدد السعة و المواعيد, و تابع الحضور من مكان واحد.", 
 
     "next": "التالي",
-    "startNow": "ابدأ الآن"
+    "startNow": "ابدأ الآن", 
+
+    "welcomToElcenter": "أهلا بك في السنتر",
+    "subWelcom": "اختر نوع حسابك للبدء في تنظيم مجموعاتك الدراسية أو حجز أقرب مجموعة لك بدون أي تعارض في المواعيد.", 
+
+    "student": "طالب",
+    "teacher": "معلم", 
+
+    "studentSelectionSubTitle": "ابحث عن المعلمين , قارن التقييمات و الاسعار و احجز مجموعتك.",
+
+    "teacherSelectionSubtitle": "أنشئ مجموعاتك , نظم جدولك و تابع طلابك", 
+
+    "contenueAs": "المابعة ك",
+    "allLevels": "جميع المراحل الدراسية: ابتدائي ● اعدادي ● ثانوي", 
+
+    "groupsPlatform": "منصة دروس و مجموعات",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+
+    "createNewAccount": "إنشاء حساب {accountType} جديد.", 
+
+    "joinElcenter": "انضم إلى منصة السنتر في خطوات بسيطة",
+    "fullName": "الاسم بالكامل",
+    "fullNameHint": "يوسف أحمد علي",
+    "email": "البريد الالكتروني",
+    "emailHint": "example@gmail.com",
+    "phoneNumber": "رقم الهاتف",
+    "phoneNumberHint": "01XXXXXXXX",
+    "city": "المحافظة",
+    "cityHint": "الأسكندرية",
+    "state": "المنطقة", 
+    "stateHint": "سموحة",
+    "password": "كلمة المرور",
+    "passwordHint": "كلمة مرور مكونة من 8 أحرف على الأقل",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "confirmPasswordHint": "أعد كتابة كلمة المرور",
+
+    
+    "subject": "المادة الدراسية",
+    "subjectHint": "الفيزياء",
+
+    "educationalLevels": "المراحل الدراسية",
+    "primary": "ابتدائي",
+    "middle": "اعدادي",
+    "secondary": "ثانوي",
+    "expYears": "عدد سنين الخبرة",
+    "expYearsHint": "10",
+
+    "alreadyHaveAccount": "لدي حساب بالفعل"
+
 }

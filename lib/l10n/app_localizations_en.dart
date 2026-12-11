@@ -34,4 +34,114 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get startNow => 'Start Now';
+
+  @override
+  String get welcomToElcenter => 'Welcom to Elcenter';
+
+  @override
+  String get subWelcom => 'Select your account type to start organizing your study groups or to book the group nearest to you, ensuring there are no scheduling conflicts.';
+
+  @override
+  String get student => 'Student';
+
+  @override
+  String get studentSelectionSubTitle => 'Find teachers, compare ratings and prices, and book your sessions.';
+
+  @override
+  String get teacher => 'Teacher';
+
+  @override
+  String get teacherSelectionSubtitle => 'Create your groups, organize your schedule, and track your students';
+
+  @override
+  String get contenueAs => 'Contenue as ';
+
+  @override
+  String get allLevels => 'All educational levels: primary ● middle ● secondary';
+
+  @override
+  String get groupsPlatform => 'Studing groups platform';
+
+  @override
+  String get login => 'Login';
+
+  @override
+  String get signup => 'Signup';
+
+  @override
+  String createNewAccount(String accountType) {
+    return 'Create new $accountType account';
+  }
+
+  @override
+  String get joinElcenter => 'Join Elcenter platform in few steps';
+
+  @override
+  String get fullName => 'Full name';
+
+  @override
+  String get fullNameHint => 'Youssef Ahmed Ali';
+
+  @override
+  String get email => 'Email';
+
+  @override
+  String get emailHint => 'example@gmail.com';
+
+  @override
+  String get phoneNumber => 'Phone number';
+
+  @override
+  String get phoneNumberHint => '01XXXXXXXX';
+
+  @override
+  String get city => 'City';
+
+  @override
+  String get cityHint => 'Alexandria';
+
+  @override
+  String get state => 'State';
+
+  @override
+  String get stateHint => 'Smoha';
+
+  @override
+  String get password => 'Password';
+
+  @override
+  String get passwordHint => 'write a pssword that contains 8 characters at least';
+
+  @override
+  String get confirmPassword => 'Confirm password';
+
+  @override
+  String get confirmPasswordHint => 'Retype password';
+
+  @override
+  String get subject => 'Subject';
+
+  @override
+  String get subjectHint => 'Physics';
+
+  @override
+  String get educationalLevels => 'Educational levels';
+
+  @override
+  String get primary => 'Primary';
+
+  @override
+  String get middle => 'Middle';
+
+  @override
+  String get secondary => 'secondary';
+
+  @override
+  String get expYears => 'Experaince years';
+
+  @override
+  String get expYearsHint => '10';
+
+  @override
+  String get alreadyHaveAccount => 'Already have an account';
 }
