@@ -25,7 +25,7 @@ class ElcenterApp extends StatelessWidget {
         theme: AppTheme.light,
         darkTheme: AppTheme.dark,
         themeMode: ThemeMode.dark,
-        locale: Locale("en"),
+        locale: Locale("ar"),
         supportedLocales: [Locale("en"), Locale("ar")],
         localizationsDelegates: [
           AppLocalizations.delegate,

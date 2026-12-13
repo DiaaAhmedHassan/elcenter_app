@@ -1,8 +1,10 @@
 
 import 'package:elcenter/core/design_system/app_theme.dart';
 import 'package:elcenter/core/design_system/app_typography.dart';
+import 'package:elcenter/core/routing/route_names.dart';
 import 'package:elcenter/core/shared_widgets/directed_icon.dart';
 import 'package:elcenter/core/shared_widgets/icon_container.dart';
+import 'package:elcenter/features/authentication/presentation/widgets/auth_row.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/student_widgets/student_signup_form.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/teacher_widgets/teacher_signup_form.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
@@ -37,7 +39,7 @@ class SignupScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(local.createNewAccount(isStudent? local.student: local.teacher), style: AppTypography.titleLg,),
-            Text("إنضم إلى منصة السنتر في خطوات بسيطة", style: AppTypography.bodyMd.copyWith(color: context.colors.onSurfaceVariant),),
+            Text(local.joinElcenter, style: AppTypography.bodyMd.copyWith(color: context.colors.onSurfaceVariant),),
           ],
         ),
 
@@ -53,16 +55,13 @@ class SignupScreen extends StatelessWidget {
                 SizedBox(height: 20.h,),
                 isStudent? StudentSignupForm(): TeacherSignupForm(),
                 SizedBox(height: 20.h,),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Text("لدي حساب بالفعل"),
-                    SizedBox(width: 5.w,),
-                    TextButton(
-                      onPressed: (){},
-                      child: Text("تسجيل دخول", style: AppTypography.bodySm.copyWith(color:context.colors.primary),)),
-                  ],
-                ), 
+                AuthRow(
+                  title: local.alreadyHaveAccount,
+                  action: local.login,
+                  onTap: (){
+                     Navigator.pushNamed(context, RouteNames.signin, arguments: isStudent);
+                  },
+                ),
 
                 SizedBox(height: 50.h,)
               ],

@@ -144,4 +144,22 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get alreadyHaveAccount => 'لدي حساب بالفعل';
+
+  @override
+  String get welcomBack => 'مرحبًا بعودتك';
+
+  @override
+  String get welcomBackTeacher => 'أهلا بك يا أستاذ';
+
+  @override
+  String get teacherRejoin => 'سجّل دخول لإدارة مجموعاتك، جدول حصصك، وقوائم طلابك';
+
+  @override
+  String get studentRjoin => 'سجل دخول لمتابعة مجموعاتك و جدولك الاسبوعي';
+
+  @override
+  String get forgotPassword => 'نسيت كلمة المرور ؟';
+
+  @override
+  String get dontHaveAccount => 'ليس لدي حساب';
 }

@@ -60,7 +60,15 @@
     "expYears": "Experaince years",
     "expYearsHint": "10",
 
-    "alreadyHaveAccount": "Already have an account"
+    "alreadyHaveAccount": "Already have an account", 
+
+
+    "welcomBack": "Welcom back",
+    "welcomBackTeacher": "Welcom back teacher",
+    "teacherRejoin": "Login to access your groups, class schedule and student lists",
+    "studentRjoin": "Login to follow your groups and time table",
+    "forgotPassword": "Forgot password ?",
+    "dontHaveAccount": "Don't have an account yet"
     
 
 }

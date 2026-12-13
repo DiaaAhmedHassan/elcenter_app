@@ -364,6 +364,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Already have an account'**
   String get alreadyHaveAccount;
+
+  /// No description provided for @welcomBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcom back'**
+  String get welcomBack;
+
+  /// No description provided for @welcomBackTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcom back teacher'**
+  String get welcomBackTeacher;
+
+  /// No description provided for @teacherRejoin.
+  ///
+  /// In en, this message translates to:
+  /// **'Login to access your groups, class schedule and student lists'**
+  String get teacherRejoin;
+
+  /// No description provided for @studentRjoin.
+  ///
+  /// In en, this message translates to:
+  /// **'Login to follow your groups and time table'**
+  String get studentRjoin;
+
+  /// No description provided for @forgotPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot password ?'**
+  String get forgotPassword;
+
+  /// No description provided for @dontHaveAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t have an account yet'**
+  String get dontHaveAccount;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -1,5 +1,4 @@
 import 'package:elcenter/core/design_system/app_theme.dart';
-import 'package:elcenter/core/design_system/app_typography.dart';
 import 'package:elcenter/core/shared_widgets/app_button.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_input.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/horizontal_inputs.dart';

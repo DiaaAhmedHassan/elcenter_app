@@ -60,6 +60,13 @@
     "expYears": "عدد سنين الخبرة",
     "expYearsHint": "10",
 
-    "alreadyHaveAccount": "لدي حساب بالفعل"
+    "alreadyHaveAccount": "لدي حساب بالفعل", 
+
+    "welcomBack": "مرحبًا بعودتك",
+    "welcomBackTeacher": "أهلا بك يا أستاذ",
+    "teacherRejoin": "سجّل دخول لإدارة مجموعاتك، جدول حصصك، وقوائم طلابك",
+    "studentRjoin": "سجل دخول لمتابعة مجموعاتك و جدولك الاسبوعي",
+    "forgotPassword": "نسيت كلمة المرور ؟",
+    "dontHaveAccount": "ليس لدي حساب"
 
 }

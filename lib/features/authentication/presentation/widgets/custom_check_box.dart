@@ -3,6 +3,7 @@ import 'package:elcenter/core/design_system/app_typography.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
+// ignore: must_be_immutable
 class CustomCheckBox extends StatefulWidget {
    CustomCheckBox({super.key, required this.label, this.isChecked = false});
 

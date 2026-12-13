@@ -144,4 +144,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get alreadyHaveAccount => 'Already have an account';
+
+  @override
+  String get welcomBack => 'Welcom back';
+
+  @override
+  String get welcomBackTeacher => 'Welcom back teacher';
+
+  @override
+  String get teacherRejoin => 'Login to access your groups, class schedule and student lists';
+
+  @override
+  String get studentRjoin => 'Login to follow your groups and time table';
+
+  @override
+  String get forgotPassword => 'Forgot password ?';
+
+  @override
+  String get dontHaveAccount => 'Don\'t have an account yet';
 }
