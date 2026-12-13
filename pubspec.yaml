@@ -39,6 +39,8 @@ dependencies:
     sdk: flutter
   flutter_screenutil_plus: ^2.0.0
   flutter_svg: ^2.5.1
+  supabase_flutter: ^2.18.5
+  get_it: ^9.3.0
 
 dev_dependencies:
   flutter_test:

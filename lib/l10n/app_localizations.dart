@@ -257,6 +257,12 @@ abstract class AppLocalizations {
   /// **'Phone number'**
   String get phoneNumber;
 
+  /// No description provided for @parentPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent phone number'**
+  String get parentPhoneNumber;
+
   /// No description provided for @phoneNumberHint.
   ///
   /// In en, this message translates to:

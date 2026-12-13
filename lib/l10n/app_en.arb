@@ -41,6 +41,7 @@
     "email": "Email",
     "emailHint": "example@gmail.com",
     "phoneNumber": "Phone number",
+    "parentPhoneNumber": "Parent phone number",
     "phoneNumberHint": "01XXXXXXXX",
     "city": "City",
     "cityHint": "Alexandria",

@@ -92,6 +92,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get phoneNumber => 'Phone number';
 
   @override
+  String get parentPhoneNumber => 'Parent phone number';
+
+  @override
   String get phoneNumberHint => '01XXXXXXXX';
 
   @override

@@ -1,7 +1,7 @@
 import 'package:elcenter/core/design_system/app_theme.dart';
 import 'package:elcenter/core/design_system/app_typography.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_row.dart';
-import 'package:elcenter/features/authentication/presentation/widgets/student_widgets/sudent_sigin_form.dart';
+import 'package:elcenter/features/authentication/presentation/widgets/signin_form.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';

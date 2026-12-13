@@ -30,6 +30,8 @@ class StudentSignupForm extends StatelessWidget {
             SizedBox(height: 16.h),
             AuthInput(label: local.phoneNumber, hint: local.phoneNumberHint),
             SizedBox(height: 16.h),
+            AuthInput(label: local.parentPhoneNumber, hint: local.phoneNumberHint),
+            SizedBox(height: 16.h),
             HorizontalInputs(children: [
               AuthInput(label: local.city, hint: local.cityHint,),
               AuthInput(label: local.state, hint: local.stateHint,),

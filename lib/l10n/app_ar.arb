@@ -39,7 +39,9 @@
     "email": "البريد الالكتروني",
     "emailHint": "example@gmail.com",
     "phoneNumber": "رقم الهاتف",
+    "parentPhoneNumber": "رقم هاتف ولي الأمر",
     "phoneNumberHint": "01XXXXXXXX",
+    
     "city": "المحافظة",
     "cityHint": "الأسكندرية",
     "state": "المنطقة", 

@@ -92,6 +92,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get phoneNumber => 'رقم الهاتف';
 
   @override
+  String get parentPhoneNumber => 'رقم هاتف ولي الأمر';
+
+  @override
   String get phoneNumberHint => '01XXXXXXXX';
 
   @override
