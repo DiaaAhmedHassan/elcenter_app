@@ -11,6 +11,7 @@ import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 class TeacherSignupForm extends StatelessWidget {
   const TeacherSignupForm({super.key});
 
+
   @override
   Widget build(BuildContext context) {
     final local = AppLocalizations.of(context)!;
@@ -62,7 +63,7 @@ class TeacherSignupForm extends StatelessWidget {
             SizedBox(height: 12.h),
 
             AppButton(
-              label: "إنشاء حساب طالب",
+              label: "${local.signup} ${local.teacher}",
               onPressed: () {},
               backgroundColor: context.appColors.accent,
             ),
