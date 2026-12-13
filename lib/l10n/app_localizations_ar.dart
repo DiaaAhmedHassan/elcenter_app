@@ -34,4 +34,132 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get startNow => 'ابدأ الآن';
+
+  @override
+  String get welcomToElcenter => 'أهلا بك في السنتر';
+
+  @override
+  String get subWelcom => 'اختر نوع حسابك للبدء في تنظيم مجموعاتك الدراسية أو حجز أقرب مجموعة لك بدون أي تعارض في المواعيد.';
+
+  @override
+  String get student => 'طالب';
+
+  @override
+  String get studentSelectionSubTitle => 'ابحث عن المعلمين , قارن التقييمات و الاسعار و احجز مجموعتك.';
+
+  @override
+  String get teacher => 'معلم';
+
+  @override
+  String get teacherSelectionSubtitle => 'أنشئ مجموعاتك , نظم جدولك و تابع طلابك';
+
+  @override
+  String get contenueAs => 'المابعة ك';
+
+  @override
+  String get allLevels => 'جميع المراحل الدراسية: ابتدائي ● اعدادي ● ثانوي';
+
+  @override
+  String get groupsPlatform => 'منصة دروس و مجموعات';
+
+  @override
+  String get login => 'تسجيل الدخول';
+
+  @override
+  String get signup => 'إنشاء حساب';
+
+  @override
+  String createNewAccount(String accountType) {
+    return 'إنشاء حساب $accountType جديد.';
+  }
+
+  @override
+  String get joinElcenter => 'انضم إلى منصة السنتر في خطوات بسيطة';
+
+  @override
+  String get fullName => 'الاسم بالكامل';
+
+  @override
+  String get fullNameHint => 'يوسف أحمد علي';
+
+  @override
+  String get email => 'البريد الالكتروني';
+
+  @override
+  String get emailHint => 'example@gmail.com';
+
+  @override
+  String get phoneNumber => 'رقم الهاتف';
+
+  @override
+  String get phoneNumberHint => '01XXXXXXXX';
+
+  @override
+  String get city => 'المحافظة';
+
+  @override
+  String get cityHint => 'الأسكندرية';
+
+  @override
+  String get state => 'المنطقة';
+
+  @override
+  String get stateHint => 'سموحة';
+
+  @override
+  String get password => 'كلمة المرور';
+
+  @override
+  String get passwordHint => 'كلمة مرور مكونة من 8 أحرف على الأقل';
+
+  @override
+  String get confirmPassword => 'تأكيد كلمة المرور';
+
+  @override
+  String get confirmPasswordHint => 'أعد كتابة كلمة المرور';
+
+  @override
+  String get subject => 'المادة الدراسية';
+
+  @override
+  String get subjectHint => 'الفيزياء';
+
+  @override
+  String get educationalLevels => 'المراحل الدراسية';
+
+  @override
+  String get primary => 'ابتدائي';
+
+  @override
+  String get middle => 'اعدادي';
+
+  @override
+  String get secondary => 'ثانوي';
+
+  @override
+  String get expYears => 'عدد سنين الخبرة';
+
+  @override
+  String get expYearsHint => '10';
+
+  @override
+  String get alreadyHaveAccount => 'لدي حساب بالفعل';
+
+  @override
+  String get welcomBack => 'مرحبًا بعودتك';
+
+  @override
+  String get welcomBackTeacher => 'أهلا بك يا أستاذ';
+
+  @override
+  String get teacherRejoin => 'سجّل دخول لإدارة مجموعاتك، جدول حصصك، وقوائم طلابك';
+
+  @override
+  String get studentRjoin => 'سجل دخول لمتابعة مجموعاتك و جدولك الاسبوعي';
+
+  @override
+  String get forgotPassword => 'نسيت كلمة المرور ؟';
+
+  @override
+  String get dontHaveAccount => 'ليس لدي حساب';
 }
