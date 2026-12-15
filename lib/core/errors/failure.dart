@@ -13,6 +13,10 @@ final class AuthFailure extends Failure{
   const AuthFailure({super.cause, super.stackTrace});
 }
 
+final class EmailNotVerifiedFailure extends Failure{
+  const EmailNotVerifiedFailure({super.cause, super.stackTrace});
+}
+
 final class PermissionFailure extends Failure{
   const PermissionFailure({super.cause, super.stackTrace});
 }

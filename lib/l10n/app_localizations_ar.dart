@@ -165,4 +165,43 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get dontHaveAccount => 'ليس لدي حساب';
+
+  @override
+  String get errorNetwork => 'لا يوجد اتصال بالإنترنت. تحقق من الشبكة وحاول مرة أخرى';
+
+  @override
+  String get errorAuth => 'تعذّر إتمام العملية. تحقق من بياناتك وحاول مرة أخرى';
+
+  @override
+  String get errorEmailExists => 'هذا البريد الإلكتروني مسجّل بالفعل';
+
+  @override
+  String get errorWrongAccountType => 'هذا الحساب غير مسجّل بهذه الصفة';
+
+  @override
+  String get errorGeneric => 'حدث خطأ ما. حاول مرة أخرى';
+
+  @override
+  String get errorEmailNotVerified => 'لم يتم تأكيد بريدك الإلكتروني بعد. افتح الرابط الذي أرسلناه لك ثم سجّل الدخول';
+
+  @override
+  String get verifyEmailSent => 'أرسلنا رابط تأكيد إلى بريدك الإلكتروني. افتحه لتفعيل حسابك ثم سجّل الدخول';
+
+  @override
+  String get signedInSuccessfully => 'تم تسجيل الدخول بنجاح';
+
+  @override
+  String get fieldRequired => 'هذا الحقل مطلوب';
+
+  @override
+  String get invalidEmail => 'أدخل بريدًا إلكترونيًا صحيحًا';
+
+  @override
+  String get passwordTooShort => 'كلمة المرور يجب ألا تقل عن 6 أحرف';
+
+  @override
+  String get passwordsDontMatch => 'كلمتا المرور غير متطابقتين';
+
+  @override
+  String get invalidNumber => 'أدخل رقمًا صحيحًا';
 }

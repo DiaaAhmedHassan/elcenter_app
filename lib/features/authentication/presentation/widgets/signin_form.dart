@@ -1,40 +1,82 @@
-import 'package:elcenter/core/design_system/app_theme.dart';
-import 'package:elcenter/core/shared_widgets/app_button.dart';
+import 'package:elcenter/features/authentication/presentation/cubit/auth_cubit.dart';
+import 'package:elcenter/features/authentication/presentation/utils/auth_validators.dart';
+import 'package:elcenter/features/authentication/presentation/widgets/auth_form_card.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_input.dart';
+import 'package:elcenter/features/authentication/presentation/widgets/auth_submit_button.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
-class SigninForm extends StatelessWidget {
+class SigninForm extends StatefulWidget {
   const SigninForm({super.key, required this.isStudent});
 
   final bool isStudent;
 
   @override
-  Widget build(BuildContext context) {
-    final local = AppLocalizations.of(context)!;
-    return Container(
-      padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 20.h),
-      width: double.infinity,
-      decoration: BoxDecoration(
-        color: context.colors.surface, 
-        border: BoxBorder.all(color: context.colors.outline),
-        borderRadius: BorderRadius.circular(16.r)
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          AuthInput(label: local.email, hint: local.emailHint,),
-          SizedBox(height: 16.h,),
-          AuthInput(label: local.password, hint: local.passwordHint, isPassword: true,),
-          SizedBox(height: 16.h,),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: TextButton(onPressed: (){}, child: Text(local.forgotPassword))), 
-          SizedBox(height: 16.h,),
-          AppButton(label:"${local.login} ${isStudent? local.student: local.teacher}", onPressed: (){})
+  State<SigninForm> createState() => _SigninFormState();
+}
 
-        ],
+class _SigninFormState extends State<SigninForm> {
+  final _formKey = GlobalKey<FormState>();
+  final _email = TextEditingController();
+  final _password = TextEditingController();
+
+  @override
+  void dispose() {
+    _email.dispose();
+    _password.dispose();
+    super.dispose();
+  }
+
+  void _submit() {
+    if (!_formKey.currentState!.validate()) return;
+    final cubit = context.read<AuthCubit>();
+    final email = _email.text.trim();
+    if (widget.isStudent) {
+      cubit.signInStudent(email, _password.text);
+    } else {
+      cubit.signInTeacher(email, _password.text);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context)!;
+    final v = AuthValidators(l);
+    return Form(
+      key: _formKey,
+      child: AuthFormCard(
+        padding: 20,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            AuthInput(
+              label: l.email,
+              hint: l.emailHint,
+              controller: _email,
+              inputType: TextInputType.emailAddress,
+              validator: v.email,
+            ),
+            SizedBox(height: 16.h),
+            AuthInput(
+              label: l.password,
+              hint: l.passwordHint,
+              controller: _password,
+              isPassword: true,
+            ),
+            SizedBox(height: 16.h),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(onPressed: () {}, child: Text(l.forgotPassword)),
+            ),
+            SizedBox(height: 16.h),
+            AuthSubmitButton(
+              label: "${l.login} ${widget.isStudent ? l.student : l.teacher}",
+              onPressed: _submit,
+            ),
+          ],
+        ),
       ),
     );
   }

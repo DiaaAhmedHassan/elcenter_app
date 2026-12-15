@@ -406,6 +406,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Don\'t have an account yet'**
   String get dontHaveAccount;
+
+  /// No description provided for @errorNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'No internet connection. Check your network and try again.'**
+  String get errorNetwork;
+
+  /// No description provided for @errorAuth.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t complete the request. Check your details and try again.'**
+  String get errorAuth;
+
+  /// No description provided for @errorEmailExists.
+  ///
+  /// In en, this message translates to:
+  /// **'This email is already registered'**
+  String get errorEmailExists;
+
+  /// No description provided for @errorWrongAccountType.
+  ///
+  /// In en, this message translates to:
+  /// **'This account isn\'t registered for this role'**
+  String get errorWrongAccountType;
+
+  /// No description provided for @errorGeneric.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong. Please try again.'**
+  String get errorGeneric;
+
+  /// No description provided for @errorEmailNotVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Your email isn\'t verified yet. Open the link we emailed you, then sign in.'**
+  String get errorEmailNotVerified;
+
+  /// No description provided for @verifyEmailSent.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent a verification link to your email. Open it to activate your account, then sign in.'**
+  String get verifyEmailSent;
+
+  /// No description provided for @signedInSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in successfully'**
+  String get signedInSuccessfully;
+
+  /// No description provided for @fieldRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'This field is required'**
+  String get fieldRequired;
+
+  /// No description provided for @invalidEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email'**
+  String get invalidEmail;
+
+  /// No description provided for @passwordTooShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must be at least 6 characters'**
+  String get passwordTooShort;
+
+  /// No description provided for @passwordsDontMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Passwords don\'t match'**
+  String get passwordsDontMatch;
+
+  /// No description provided for @invalidNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid number'**
+  String get invalidNumber;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

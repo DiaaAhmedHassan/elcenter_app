@@ -165,4 +165,43 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dontHaveAccount => 'Don\'t have an account yet';
+
+  @override
+  String get errorNetwork => 'No internet connection. Check your network and try again.';
+
+  @override
+  String get errorAuth => 'Couldn\'t complete the request. Check your details and try again.';
+
+  @override
+  String get errorEmailExists => 'This email is already registered';
+
+  @override
+  String get errorWrongAccountType => 'This account isn\'t registered for this role';
+
+  @override
+  String get errorGeneric => 'Something went wrong. Please try again.';
+
+  @override
+  String get errorEmailNotVerified => 'Your email isn\'t verified yet. Open the link we emailed you, then sign in.';
+
+  @override
+  String get verifyEmailSent => 'We sent a verification link to your email. Open it to activate your account, then sign in.';
+
+  @override
+  String get signedInSuccessfully => 'Signed in successfully';
+
+  @override
+  String get fieldRequired => 'This field is required';
+
+  @override
+  String get invalidEmail => 'Enter a valid email';
+
+  @override
+  String get passwordTooShort => 'Password must be at least 6 characters';
+
+  @override
+  String get passwordsDontMatch => 'Passwords don\'t match';
+
+  @override
+  String get invalidNumber => 'Enter a valid number';
 }

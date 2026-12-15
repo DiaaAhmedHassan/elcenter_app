@@ -11,6 +11,16 @@ class TeacherModel extends Teacher {
     required super.experiancYears,
   });
 
+  factory TeacherModel.fromEntity(Teacher t) => TeacherModel(
+        uid: t.uid,
+        name: t.name,
+        email: t.email,
+        phoneNumber: t.phoneNumber,
+        city: t.city,
+        subject: t.subject,
+        experiancYears: t.experiancYears,
+      );
+
   factory TeacherModel.fromJson(Map<String, dynamic> json){
     return TeacherModel(
       uid: json['teacherId'], 

@@ -11,6 +11,15 @@ class StudentModel extends Student {
     required super.state,
   });
 
+  factory StudentModel.fromEntity(Student s) => StudentModel(
+        uid: s.uid,
+        name: s.name,
+        email: s.email,
+        phoneNumber: s.phoneNumber,
+        city: s.city,
+        parentPhoneNumber: s.parentPhoneNumber,
+        state: s.state,
+      );
 
   factory StudentModel.fromJson(Map<String, dynamic> json){
     return StudentModel(
@@ -18,8 +27,8 @@ class StudentModel extends Student {
      name: json['studentName'], 
      email: json['studentEmail'],
      phoneNumber: json['studentPhone'], 
-     city: json['city'], 
      parentPhoneNumber: json['parentPhone'],
+     city: json['city'], 
      state: json['state']);
   } 
 
@@ -27,10 +36,10 @@ class StudentModel extends Student {
     return {
       'studentId': uid,
       'studentName':name,
-      'email':email,
+      'studentEmail':email,
       'studentPhone':phoneNumber,
-      'city':city,
       'parentPhone':parentPhoneNumber,
+      'city':city,
       'state':state
     };
   }

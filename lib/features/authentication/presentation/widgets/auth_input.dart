@@ -1,4 +1,5 @@
 import 'package:elcenter/core/design_system/app_typography.dart';
+import 'package:elcenter/features/authentication/presentation/utils/auth_validators.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
@@ -10,7 +11,9 @@ class AuthInput extends StatefulWidget {
     this.inputType,
     this.controller,
     this.isPassword = false,
-    this.textDirection = TextDirection.ltr
+    this.textDirection,
+    this.validator,
+    this.onSaved,
   });
 
   final String label;
@@ -18,8 +21,10 @@ class AuthInput extends StatefulWidget {
   final TextInputType? inputType;
   final TextEditingController? controller;
   final bool isPassword;
-  final TextDirection textDirection;
- 
+  final TextDirection? textDirection;
+  /// Defaults to "required" when null.
+  final String? Function(String?)? validator;
+  final void Function(String value)? onSaved;
 
   @override
   State<AuthInput> createState() => _AuthInputState();
@@ -48,6 +53,8 @@ class _AuthInputState extends State<AuthInput> {
           controller: widget.controller,
           keyboardType: widget.inputType,
           obscureText: obsecureText,
+          validator: widget.validator ?? AuthValidators.of(context).notEmpty,
+          onSaved: (v) => widget.onSaved?.call(v?.trim() ?? ''),
           decoration: InputDecoration(
             suffixIcon: widget.isPassword
                 ? IconButton(

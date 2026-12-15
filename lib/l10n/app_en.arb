@@ -69,7 +69,20 @@
     "teacherRejoin": "Login to access your groups, class schedule and student lists",
     "studentRjoin": "Login to follow your groups and time table",
     "forgotPassword": "Forgot password ?",
-    "dontHaveAccount": "Don't have an account yet"
-    
+    "dontHaveAccount": "Don't have an account yet",
+
+    "errorNetwork": "No internet connection. Check your network and try again.",
+    "errorAuth": "Couldn't complete the request. Check your details and try again.",
+    "errorEmailExists": "This email is already registered",
+    "errorWrongAccountType": "This account isn't registered for this role",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "errorEmailNotVerified": "Your email isn't verified yet. Open the link we emailed you, then sign in.",
+    "verifyEmailSent": "We sent a verification link to your email. Open it to activate your account, then sign in.",
+    "signedInSuccessfully": "Signed in successfully",
+    "fieldRequired": "This field is required",
+    "invalidEmail": "Enter a valid email",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "passwordsDontMatch": "Passwords don't match",
+    "invalidNumber": "Enter a valid number"
 
 }

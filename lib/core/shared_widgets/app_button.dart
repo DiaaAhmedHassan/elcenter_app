@@ -10,12 +10,14 @@ class AppButton extends StatelessWidget {
     this.suffixIcon,
     this.prefixIcon,
     required this.onPressed,
+    this.isLoading = false,
     this.backgroundColor,
     this.forgroundColor,
   });
 
   final String label;
-  final void Function() onPressed;
+  final VoidCallback? onPressed;
+  final bool isLoading;
   final IconData? suffixIcon;
   final IconData? prefixIcon;
   final Color? backgroundColor;
@@ -36,8 +38,14 @@ class AppButton extends StatelessWidget {
       backgroundColor: bg,
       foregroundColor: fg
     ),
-    onPressed: onPressed, 
-    child: Row(
+    onPressed: isLoading ? null : onPressed,
+    child: isLoading
+      ? SizedBox(
+          width: 20.sp,
+          height: 20.sp,
+          child: CircularProgressIndicator(strokeWidth: 2, color: fg),
+        )
+      : Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         if(prefixIcon != null) ...[

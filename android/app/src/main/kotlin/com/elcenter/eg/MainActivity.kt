@@ -1,4 +1,4 @@
-package com.example.elcenter
+package com.elcenter.eg
 
 import io.flutter.embedding.android.FlutterActivity
 
