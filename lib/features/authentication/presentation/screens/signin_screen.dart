@@ -4,7 +4,7 @@ import 'package:elcenter/features/authentication/presentation/widgets/auth_liste
 import 'package:elcenter/features/authentication/presentation/widgets/auth_row.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/signin_form.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class SigninScreen extends StatelessWidget {

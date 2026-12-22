@@ -4,7 +4,7 @@ import 'package:elcenter/core/shared_widgets/app_button.dart';
 import 'package:elcenter/core/shared_widgets/directed_icon.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/selection_option_card.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 

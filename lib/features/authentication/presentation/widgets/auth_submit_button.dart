@@ -1,7 +1,7 @@
 import 'package:elcenter/core/shared_widgets/app_button.dart';
 import 'package:elcenter/features/authentication/presentation/cubit/auth_cubit.dart';
 import 'package:elcenter/features/authentication/presentation/cubit/auth_state.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 /// [AppButton] that shows a spinner while the [AuthCubit] is loading.

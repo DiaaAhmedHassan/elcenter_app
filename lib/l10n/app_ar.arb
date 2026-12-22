@@ -83,6 +83,12 @@
     "invalidEmail": "أدخل بريدًا إلكترونيًا صحيحًا",
     "passwordTooShort": "كلمة المرور يجب ألا تقل عن 6 أحرف",
     "passwordsDontMatch": "كلمتا المرور غير متطابقتين",
-    "invalidNumber": "أدخل رقمًا صحيحًا"
+    "invalidNumber": "أدخل رقمًا صحيحًا", 
+
+    "verifiyEmail": "تحقق من بريدك الالكتروني",
+    "continueVerification": "لمتابعة إعداد حسابك على السنتر, يرجى التحقق من بريدك الالكتروني",
+    "verify": "تحقق من {emailAddress}",
+    "verificationWarning": "تحذير قد تجد الرسالة في الرسائل غير المرغوب فيها",
+    "couldNotOpenMail": "تعذّر فتح تطبيق البريد. يرجى فتح بريدك الإلكتروني يدويًا"
 
 }

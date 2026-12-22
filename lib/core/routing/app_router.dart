@@ -1,11 +1,14 @@
 import 'package:elcenter/core/di/injection_container.dart';
 import 'package:elcenter/core/routing/route_names.dart';
 import 'package:elcenter/features/authentication/presentation/cubit/auth_cubit.dart';
+import 'package:elcenter/features/authentication/presentation/cubit/verification_cubit.dart';
 import 'package:elcenter/features/authentication/presentation/screens/role_selection_screen.dart';
 import 'package:elcenter/features/authentication/presentation/screens/signin_screen.dart';
 import 'package:elcenter/features/authentication/presentation/screens/signup_screen.dart';
+import 'package:elcenter/features/authentication/presentation/screens/verification_screen.dart';
+import 'package:elcenter/features/home/presentation/screens/home.dart';
 import 'package:elcenter/features/onboarding/presentation/screens/onboarding_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class AppRouter {
@@ -26,7 +29,26 @@ class AppRouter {
       case RouteNames.signin:
         final isStudent = settings.arguments as bool? ?? true;
         return MaterialPageRoute(builder: (_) => _withAuth(SigninScreen(isStudent: isStudent)));
-      
+      case RouteNames.verification:
+        final args = settings.arguments;
+        final verification = args is VerificationArgs
+            ? args
+            : VerificationArgs(
+                email: args is String ? args : "diaalion06@gmail.com",
+                isStudent: true,
+              );
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider(
+            create: (_) => VerificationCubit(),
+            child: VerificationScreen(
+              email: verification.email,
+              isStudent: verification.isStudent,
+            ),
+          ),
+        );
+
+        case RouteNames.home:
+          return MaterialPageRoute(builder: (_) => Home());
       default:
         return MaterialPageRoute(builder: (_) => const Scaffold(
           body: Center(

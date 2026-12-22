@@ -1,10 +1,11 @@
+import 'package:elcenter/core/routing/route_names.dart';
 import 'package:elcenter/features/authentication/presentation/cubit/auth_cubit.dart';
 import 'package:elcenter/features/authentication/presentation/utils/auth_validators.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_form_card.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_input.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_submit_button.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
@@ -35,6 +36,11 @@ class _SigninFormState extends State<SigninForm> {
     final email = _email.text.trim();
     if (widget.isStudent) {
       cubit.signInStudent(email, _password.text);
+
+      //TODO convert to statless widget
+      //TODO never navigate before successfull login
+      Navigator.pushReplacementNamed(context, RouteNames.home);
+      
     } else {
       cubit.signInTeacher(email, _password.text);
     }

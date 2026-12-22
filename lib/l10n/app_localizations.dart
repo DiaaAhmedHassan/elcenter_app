@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_ar.dart';
@@ -76,17 +76,14 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
     delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
+    ...GlobalMaterialLocalizations.delegates,
   ];
 
   /// A list of this localizations delegate's supported locales.
@@ -484,6 +481,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Enter a valid number'**
   String get invalidNumber;
+
+  /// No description provided for @verifiyEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify your email address'**
+  String get verifiyEmail;
+
+  /// No description provided for @continueVerification.
+  ///
+  /// In en, this message translates to:
+  /// **'To conteinue setting up your Elcenter account, please verify that this is your email address'**
+  String get continueVerification;
+
+  /// No description provided for @verify.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify {emailAddress}'**
+  String verify(String emailAddress);
+
+  /// No description provided for @verificationWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'Warning you may find the email in the spam messages'**
+  String get verificationWarning;
+
+  /// No description provided for @couldNotOpenMail.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open your mail app. Please open your email manually.'**
+  String get couldNotOpenMail;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

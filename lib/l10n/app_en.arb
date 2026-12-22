@@ -83,6 +83,16 @@
     "invalidEmail": "Enter a valid email",
     "passwordTooShort": "Password must be at least 6 characters",
     "passwordsDontMatch": "Passwords don't match",
-    "invalidNumber": "Enter a valid number"
+    "invalidNumber": "Enter a valid number", 
+
+    "verifiyEmail": "Verify your email address",
+    "continueVerification": "To conteinue setting up your Elcenter account, please verify that this is your email address",
+    "verify": "Verify {emailAddress}",
+    "@verify": {"placeholders": {
+        "emailAddress": {"type": "String", "example": "example@gmail.com"}
+    }},
+
+    "verificationWarning": "Warning you may find the email in the spam messages",
+    "couldNotOpenMail": "Couldn't open your mail app. Please open your email manually."
 
 }

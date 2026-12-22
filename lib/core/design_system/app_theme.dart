@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_typography.dart';
 
@@ -211,7 +211,7 @@ abstract final class AppColorSchemes {
     onErrorContainer: AppPalette.lightOnErrorContainer,
     surface: AppPalette.lightSurface,
     onSurface: AppPalette.lightOnSurface,
-    surfaceContainer: AppPalette.lightSurfaceContainer,
+    surfaceContainerLow: AppPalette.lightSurfaceContainer,
     onSurfaceVariant: AppPalette.lightOnSurfaceVariant,
     outline: AppPalette.lightOutlineStrong,
     outlineVariant: AppPalette.lightOutline,
@@ -237,7 +237,7 @@ abstract final class AppColorSchemes {
     onErrorContainer: AppPalette.darkOnErrorContainer,
     surface: AppPalette.darkSurface,
     onSurface: AppPalette.darkOnSurface,
-    surfaceContainer: AppPalette.darkSurfaceContainer,
+    surfaceContainerLow: AppPalette.darkSurfaceContainer,
     onSurfaceVariant: AppPalette.darkOnSurfaceVariant,
     outline: AppPalette.darkOutlineStrong,
     outlineVariant: AppPalette.darkOutline,

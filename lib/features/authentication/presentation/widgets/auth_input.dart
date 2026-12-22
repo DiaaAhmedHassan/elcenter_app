@@ -1,6 +1,6 @@
 import 'package:elcenter/core/design_system/app_typography.dart';
 import 'package:elcenter/features/authentication/presentation/utils/auth_validators.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class AuthInput extends StatefulWidget {

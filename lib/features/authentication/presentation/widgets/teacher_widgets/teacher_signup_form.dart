@@ -9,7 +9,7 @@ import 'package:elcenter/features/authentication/presentation/widgets/horizontal
 import 'package:elcenter/features/authentication/presentation/widgets/password_fields.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/teacher_widgets/education_levels.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 

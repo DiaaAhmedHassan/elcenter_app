@@ -204,4 +204,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get invalidNumber => 'Enter a valid number';
+
+  @override
+  String get verifiyEmail => 'Verify your email address';
+
+  @override
+  String get continueVerification => 'To conteinue setting up your Elcenter account, please verify that this is your email address';
+
+  @override
+  String verify(String emailAddress) {
+    return 'Verify $emailAddress';
+  }
+
+  @override
+  String get verificationWarning => 'Warning you may find the email in the spam messages';
+
+  @override
+  String get couldNotOpenMail => 'Couldn\'t open your mail app. Please open your email manually.';
 }

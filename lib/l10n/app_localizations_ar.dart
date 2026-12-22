@@ -204,4 +204,21 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get invalidNumber => 'أدخل رقمًا صحيحًا';
+
+  @override
+  String get verifiyEmail => 'تحقق من بريدك الالكتروني';
+
+  @override
+  String get continueVerification => 'لمتابعة إعداد حسابك على السنتر, يرجى التحقق من بريدك الالكتروني';
+
+  @override
+  String verify(String emailAddress) {
+    return 'تحقق من $emailAddress';
+  }
+
+  @override
+  String get verificationWarning => 'تحذير قد تجد الرسالة في الرسائل غير المرغوب فيها';
+
+  @override
+  String get couldNotOpenMail => 'تعذّر فتح تطبيق البريد. يرجى فتح بريدك الإلكتروني يدويًا';
 }

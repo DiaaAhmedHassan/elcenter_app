@@ -4,12 +4,13 @@ import 'package:elcenter/core/design_system/app_typography.dart';
 import 'package:elcenter/core/routing/route_names.dart';
 import 'package:elcenter/core/shared_widgets/directed_icon.dart';
 import 'package:elcenter/core/shared_widgets/icon_container.dart';
+import 'package:elcenter/features/authentication/presentation/screens/verification_screen.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_listener.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/auth_row.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/student_widgets/student_signup_form.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/teacher_widgets/teacher_signup_form.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class SignupScreen extends StatelessWidget {
@@ -25,6 +26,11 @@ class SignupScreen extends StatelessWidget {
         context,
         RouteNames.signin,
         arguments: isStudent,
+      ),
+      onVerificationRequired: (email) => Navigator.pushReplacementNamed(
+        context,
+        RouteNames.verification,
+        arguments: VerificationArgs(email: email, isStudent: isStudent),
       ),
       child: Scaffold(
         appBar: AppBar(

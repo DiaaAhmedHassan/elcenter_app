@@ -2,7 +2,7 @@ import 'package:elcenter/core/constants/app_assets.dart';
 import 'package:elcenter/features/onboarding/presentation/widgets/onboarding_dots.dart';
 import 'package:elcenter/features/onboarding/presentation/widgets/onboarding_temp.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class OnboardingScreen extends StatefulWidget {

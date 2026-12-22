@@ -2,7 +2,7 @@ import 'package:elcenter/core/design_system/app_theme.dart';
 import 'package:elcenter/core/design_system/app_typography.dart';
 import 'package:elcenter/core/shared_widgets/directed_icon.dart';
 import 'package:elcenter/core/shared_widgets/icon_container.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class SelectionOptionCard extends StatelessWidget {

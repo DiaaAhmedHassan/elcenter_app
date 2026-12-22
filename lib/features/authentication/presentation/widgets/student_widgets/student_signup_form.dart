@@ -7,7 +7,7 @@ import 'package:elcenter/features/authentication/presentation/widgets/auth_submi
 import 'package:elcenter/features/authentication/presentation/widgets/horizontal_inputs.dart';
 import 'package:elcenter/features/authentication/presentation/widgets/password_fields.dart';
 import 'package:elcenter/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
